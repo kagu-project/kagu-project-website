@@ -35,6 +35,7 @@ body {
 body {
   font-family: "Sora", sans-serif;
   color: var(--text-main);
+  background-color: #010c1a;
   background: var(--bg-image);
   background-size: cover;
   background-position: center;
@@ -51,7 +52,7 @@ body::before {
   pointer-events: none;
   background:
     radial-gradient(circle at 50% 16%, rgba(189, 242, 255, 0.24) 0%, rgba(172, 239, 255, 0.02) 42%),
-    linear-gradient(180deg, rgba(1, 12, 26, 0.42) 0%, rgba(1, 12, 26, 0.78) 100%);
+    linear-gradient(180deg, rgba(1, 12, 26, 0.42) 0%, rgba(1, 12, 26, 0.7) 100%);
 }
 
 body::after {
