@@ -36,7 +36,7 @@ body {
   font-family: "Sora", sans-serif;
   color: var(--text-main);
   background-color: #010c1a;
-  background: var(--bg-image);
+  background-image: var(--bg-image);
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
